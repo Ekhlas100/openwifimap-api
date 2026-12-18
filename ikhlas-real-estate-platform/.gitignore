@@ -1,0 +1,6 @@
+amlak.db
+amlak.db-shm
+amlak.db-wal
+.venv/
+__pycache__/
+.streamlit/secrets.toml
